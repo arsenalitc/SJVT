@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60">
+  <rect width="160" height="60" rx="6" fill="#fff"/>
+  <rect x="1" y="1" width="158" height="58" rx="5" fill="none" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="80" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#1e40af">BHEL</text>
+  <text x="80" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#666">Bharat Heavy Electricals</text>
+</svg>

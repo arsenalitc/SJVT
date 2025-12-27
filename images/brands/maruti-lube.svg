@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
+  <defs>
+    <linearGradient id="marutiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="80" rx="8" fill="#fff"/>
+  <rect x="2" y="2" width="196" height="76" rx="6" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="100" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="url(#marutiGrad)">SJV-MARUTI</text>
+  <text x="100" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#333">LUBE</text>
+  <text x="100" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Premium Industrial Lubricants</text>
+</svg>

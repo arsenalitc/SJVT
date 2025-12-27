@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60">
+  <rect width="160" height="60" rx="6" fill="#fff"/>
+  <rect x="1" y="1" width="158" height="58" rx="5" fill="none" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="80" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#059669">DALMIA</text>
+  <text x="80" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Cement</text>
+</svg>

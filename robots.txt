@@ -1,0 +1,29 @@
+# Robots.txt for SJV Trading
+# https://sjvtradings.in
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://sjvtradings.in/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Disallow admin and private paths (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+Disallow: /api/
+
+# Allow important resources
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Block specific bots (optional - remove if not needed)
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10

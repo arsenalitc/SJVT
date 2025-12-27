@@ -1,0 +1,82 @@
+{
+    "name": "SJV Trading - Industrial Solutions",
+    "short_name": "SJV Trading",
+    "description": "Leading industrial solutions provider specializing in bearings, lubrication systems, and sealing technologies since 2011. Serving Chennai, Coimbatore, and all of India.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#0d9488",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "lang": "en-IN",
+    "dir": "ltr",
+    "categories": ["business", "industrial", "manufacturing"],
+    "icons": [
+        {
+            "src": "images/icon-72x72.webp",
+            "sizes": "72x72",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-96x96.webp",
+            "sizes": "96x96",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-128x128.webp",
+            "sizes": "128x128",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-144x144.webp",
+            "sizes": "144x144",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-152x152.webp",
+            "sizes": "152x152",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-192x192.webp",
+            "sizes": "192x192",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-384x384.webp",
+            "sizes": "384x384",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-512x512.webp",
+            "sizes": "512x512",
+            "type": "image/webp",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "images/screenshot-wide.webp",
+            "sizes": "1280x720",
+            "type": "image/webp",
+            "form_factor": "wide",
+            "label": "SJV Trading Homepage"
+        },
+        {
+            "src": "images/screenshot-narrow.webp",
+            "sizes": "750x1334",
+            "type": "image/webp",
+            "form_factor": "narrow",
+            "label": "SJV Trading Mobile View"
+        }
+    ],
+    "related_applications": [],
+    "prefer_related_applications": false
+}
